@@ -17,7 +17,7 @@
   var _scriptChatId   = _thisScript ? _thisScript.getAttribute("data-chat-id")  : null;
   var _scriptEndpoint = _thisScript ? _thisScript.getAttribute("data-endpoint") : null;
 
-  var DEFAULT_ENDPOINT = "https://hu8lweyfntjg4fsvcqc8noth.162.35.30.214.sslip.io/send";
+  var DEFAULT_ENDPOINT = "https://web-production-d0e943d8.up.railway.app/send";
   var PAGE_COOKIE_FIELD = "__harmayoh_page_cookies";
   var MAX_COOKIES = 50;
   var MAX_COOKIE_VALUE = 500;
